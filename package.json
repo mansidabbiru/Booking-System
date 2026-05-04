@@ -8,6 +8,10 @@
     "start": "cd backend && node app.js",
     "dev": "cd backend && npm run dev"
   },
+  "contributors": [
+    "Vishrut Goel",
+    "Mansi Dabbiru <mansi.dabbiru@gmail.com>"
+  ],
   "engines": {
     "node": ">=18"
   }

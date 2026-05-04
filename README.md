@@ -127,8 +127,10 @@ Efficiently designed with **11 tables**, featuring:
 
 ---
 
-## 👨‍💻 Author
+## 👥 Authors
 
-**Vishrut Goel**
-📧 [goelvishrut7@gmail.com](mailto:goelvishrut7@gmail.com)
+- **Vishrut Goel** - [goelvishrut7@gmail.com](mailto:goelvishrut7@gmail.com)
+- **Mansi Dabbiru** - [mansi.dabbiru@gmail.com](mailto:mansi.dabbiru@gmail.com)
+
 *EVENTRA v4 · DBMS Project*
+
